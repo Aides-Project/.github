@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title">
+  <title id="title">Aides</title>
+  <style>
+    svg { color: #171717 }
+    .paper { fill: #fafaf9 }
+    .dots { fill: #d9d9d7 }
+    .symbols { stroke: #888885 }
+    .face { color: #fff }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #f5f5f5 }
+      .paper { fill: #19191b }
+      .dots { fill: #39393c }
+      .symbols { stroke: #949498 }
+      .face { color: #171717 }
+    }
+  </style>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse" x="12" y="12">
+      <circle class="dots" cx="12" cy="12" r="1.6"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset="0.23" stop-color="white"/>
+      <stop offset="0.35" stop-color="white" stop-opacity="0"/>
+      <stop offset="0.65" stop-color="white" stop-opacity="0"/>
+      <stop offset="0.77" stop-color="white"/>
+    </linearGradient>
+    <mask id="edges">
+      <rect width="1200" height="240" fill="url(#fade)"/>
+    </mask>
+  </defs>
+  <rect class="paper" width="1200" height="240" rx="24"/>
+  <rect width="1200" height="240" rx="24" fill="url(#grid)" mask="url(#edges)"/>
+
+  <!-- Aides brand mark and wordmark -->
+  <g fill="currentColor">
+    <g transform="translate(393 60) scale(1.25)">
+      <rect x="5" y="5" width="86" height="86" rx="21"/>
+      <g class="face" transform="translate(0 5)" fill="currentColor">
+        <path d="M32 42V55a16 16 0 0 0 32 0V32" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round"/>
+        <circle cx="32" cy="28" r="5.5"/>
+        <circle cx="64" cy="18" r="5.5"/>
+      </g>
+    </g>
+    <text x="669" y="158" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="108" font-weight="700" letter-spacing="-4">Aides</text>
+  </g>
+
+  <g class="paper symbols" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="translate(72 96)">
+      <path d="M0-11Q-9-17-20-14V13Q-9 10 0 16Q9 10 20 13V-14Q9-17 0-11V16"/>
+    </g>
+    <g transform="translate(192 168)">
+      <rect x="-17" y="-15" width="34" height="32" rx="6"/>
+      <path d="M-9-19V-11M9-19V-11M-17-5H17M-6 5L-2 9L6 1" fill="none"/>
+    </g>
+    <g transform="translate(288 72)">
+      <path d="M-10-16H10Q19-16 19-7V4Q19 13 10 13H-4L-15 20V12Q-19 10-19 4V-7Q-19-16-10-16Z"/>
+      <path d="M-9-5H9M-9 3H3"/>
+    </g>
+    <g transform="translate(912 168)">
+      <rect x="-17" y="-17" width="34" height="34" rx="7"/>
+      <path d="M-9 9V1M0 9V-9M9 9V-4"/>
+    </g>
+    <g transform="translate(1008 72)">
+      <path d="M-10-19H4L15-8V14Q15 19 10 19H-10Q-15 19-15 14V-14Q-15-19-10-19Z"/>
+      <path d="M4-19V-11Q4-8 7-8H15M-7 1H7M-7 9H3"/>
+    </g>
+    <g transform="translate(1128 144)" fill="none">
+      <path d="M-11-10L-21 0L-11 10M5-16L-5 16M11-10L21 0L11 10"/>
+    </g>
+  </g>
+</svg>
