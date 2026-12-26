@@ -21,18 +21,3 @@ You can stop at the preview. To save the shortlist as a new CSV, grant permissio
 **Choose your models.** Run a [local or cloud model](https://aides.dev/docs/models) in the same workspace. Local models run on the host Mac, even when you connect from a [paired Mac](https://aides.dev/docs/devices). Cloud providers receive the content of each request you send them.
 
 **Keep your data.** Update components individually or pause them in an Area. When you uninstall a component, its workspace datasets remain available for export.
-
-## Build a component
-
-Start with the [Writing template](https://github.com/Aides-Project/template-comp-repo). It uses a single **Skill** to edit a paragraph. Add a **Connector** for controlled operations, a **View** for a native page, or a **Widget** for a dashboard summary.
-
-You can [develop, test, and package](https://aides.dev/developers) a component in its own repository. Release builds of Aides install components only from the signed official catalog.
-
-## Contribute to Aides Project
-
-| Repository | Where to start |
-| --- | --- |
-| [aides-app](https://github.com/Aides-Project/aides-app) | [Report an issue](https://github.com/Aides-Project/aides-app/issues) or work on the Mac app and App Server. |
-| [components](https://github.com/Aides-Project/components) | Improve the specifications, SDK, validation, or packaging tools. |
-| [comp-data-tools](https://github.com/Aides-Project/comp-data-tools) | Fork the component from the book club example or add a test case. |
-| [website](https://github.com/Aides-Project/website) | Improve a guide, contribute a translation, or work on [aides.dev](https://aides.dev/). |
